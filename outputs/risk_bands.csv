@@ -1,0 +1,6 @@
+band,customers,default_rate,min_score,max_score
+Very High Risk,746,0.2386,510.8988,559.938
+High Risk,1776,0.1064,560.0173,584.9484
+Medium Risk,4132,0.0503,585.0084,609.9729
+Low Risk,3370,0.0315,610.0293,624.7218
+Very Low Risk,1976,0.0172,625.0977,648.2355

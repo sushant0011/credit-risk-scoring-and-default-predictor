@@ -1,0 +1,15 @@
+feature,IV,strength
+TotalPastDue,0.5096917361692925,suspicious
+NumberOfTimes90DaysLate,0.3448975382098634,strong
+HasSevereDelinq,0.3448975382098634,strong
+RevolvingUtilizationOfUnsecuredLines,0.31560081738658535,strong
+NumberOfTime60-89DaysPastDueNotWorse,0.2729248941490911,medium
+NumberOfTime30-59DaysPastDueNotWorse,0.1540714155332621,medium
+age,0.08690993774227673,weak
+IncomePerPerson,0.020640440702564808,weak
+MonthlyIncome,0.01936861307222343,useless
+DebtRatio,0.010678944324958334,useless
+NumberOfDependents,0.0023035404667991572,useless
+NumberOfOpenCreditLinesAndLoans,0.0005901920703861581,useless
+MonthlyIncome_missing,0.0003465454722212004,useless
+NumberRealEstateLoansOrLines,0.00020974718582520988,useless

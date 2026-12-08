@@ -1,0 +1,19 @@
+{
+  "data_source": "synthetic",
+  "rows": 60000,
+  "default_rate": 0.059583333333333335,
+  "best_model": "Random Forest",
+  "scorecard_features": [
+    "NumberOfTimes90DaysLate",
+    "RevolvingUtilizationOfUnsecuredLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "age",
+    "IncomePerPerson"
+  ],
+  "scaling": {
+    "base_score": 600,
+    "base_odds": "20:1",
+    "pdo": 20
+  }
+}
